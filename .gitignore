@@ -1,0 +1,9 @@
+# build
+.build/
+dist/
+*.xcodeproj
+.swiftpm/
+# macOS
+.DS_Store
+# python
+__pycache__/
