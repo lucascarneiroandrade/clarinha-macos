@@ -1,6 +1,7 @@
 # Clarinha
 
 Essa é a Clarinha, minha gata, em versão pixel art morando na tela do Mac.
+Tem versão para Windows também: [clarinha-windows](https://github.com/lucascarneiroandrade/clarinha-windows).
 
 Ela fica andando pelo chão da tela e em cima das janelas abertas. De vez em quando senta, se lambe,
 se espreguiça, tira um cochilo ou deita de barriga pra cima. Se tiver uma janela alta, ela sobe
@@ -16,7 +17,13 @@ desligar o som do ronrono e deixar abrindo junto com o Mac.
 
 Quando tem jogo ou vídeo em tela cheia, ela some e volta depois.
 
-## Como rodar
+## Baixar
+
+O app pronto está em [Releases](https://github.com/lucascarneiroandrade/clarinha-macos/releases): baixe o zip e arraste
+o Clarinha.app para Aplicativos. Na primeira vez o macOS bloqueia, porque o app não é assinado pela Apple: depois de
+tentar abrir, vá em Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim.
+
+## Como compilar
 
 Precisa de macOS 13+ e das Command Line Tools (`xcode-select --install`). Não precisa do Xcode.
 
